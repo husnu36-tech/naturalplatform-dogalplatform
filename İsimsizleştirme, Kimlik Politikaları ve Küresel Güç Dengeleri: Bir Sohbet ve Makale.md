@@ -1,4 +1,4 @@
-İsimsizleştirme, Kimlik Politikaları ve Küresel Güç Dengeleri: Bir Sohbet ve Makale
+Taliban İsimsizleştirme, Kimlik Politikaları ve Küresel Güç Dengeleri: Bir Sohbet ve Makale
 
 **Okur:**
 
