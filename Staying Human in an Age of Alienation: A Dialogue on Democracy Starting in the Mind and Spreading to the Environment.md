@@ -1,7 +1,3 @@
-**Here is the complete, unabridged English translation of your 3-part dialogue essay, written in clear, simple, and natural English while keeping every single idea and turn of the conversation intact.**
-
----
-
 Staying Human in an Age of Alienation: A Dialogue on Democracy Starting in the Mind and Spreading to the Environment
 
 ---
