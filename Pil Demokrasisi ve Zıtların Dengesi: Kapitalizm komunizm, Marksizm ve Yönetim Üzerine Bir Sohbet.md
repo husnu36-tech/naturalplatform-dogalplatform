@@ -1,4 +1,4 @@
-Pil Demokrasisi ve Zıtların Dengesi: Kapitalizm, Marksizm ve Yönetim Üzerine Bir Sohbet
+Pil Demokrasisi ve Zıtların Dengesi: Kapitalizm komunizm, Marksizm ve Yönetim Üzerine Bir Sohbet
 
 **Kullanıcı:** Komünizm kapitalizmin bir ileri aşamasıdır; yani kapitalizmdir. Toplumun yarısı, insan beyninin yarısı kapitalizmdir. Ama ileri bir demokrasidir, basit bir demokrasidir ve demokrasi tüm topluma uygulanır; eşittir, ayrım yoktur biri kapitalist biri değil diye. Ve bir pil gibidir toplum, insan; yarısı kapitalizm yarısı karşıtı. İkisi birlikte adı Marksizmdir; yani basit demokrasi burada Marksizm ismi alır. Ama demokrasi yoksa faşizmdir. İki sınıf vardır ama biri bastırılırsa faşizm olur; demokrasi varsa iki sınıfa demokrasi olur. Ne güzel, ne basit bir demokrasi. Diğer adı ileri gelişmiş demokrasi, yani komünizm. Bu isim toplumsal yapının ismidir; yani komünizm aslında kapitalizmdir, demokrasilidir. İyi mi?
 
