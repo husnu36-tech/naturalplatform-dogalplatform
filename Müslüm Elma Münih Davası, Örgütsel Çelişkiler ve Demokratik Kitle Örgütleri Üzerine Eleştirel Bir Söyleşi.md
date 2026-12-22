@@ -1,4 +1,4 @@
-Münih Davası, Örgütsel Çelişkiler ve Demokratik Kitle Örgütleri Üzerine Eleştirel Bir Söyleşi
+Müslüm Elma Münih Davası, Örgütsel Çelişkiler ve Demokratik Kitle Örgütleri Üzerine Eleştirel Bir Söyleşi
 
 **Soru:** Yapay zekada sorun mu var bugün?
 
